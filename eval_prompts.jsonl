@@ -1,0 +1,5 @@
+{"instruction": "Explain what gradient accumulation does in one sentence."}
+{"instruction": "Convert this temperature to Celsius.", "input": "212 degrees Fahrenheit"}
+{"instruction": "Write a polite one-line reply accepting a meeting."}
+{"instruction": "Why might a small instruction dataset overfit quickly?"}
+{"instruction": "Name the capital of France."}

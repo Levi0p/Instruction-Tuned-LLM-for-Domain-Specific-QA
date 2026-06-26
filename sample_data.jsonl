@@ -1,0 +1,10 @@
+{"instruction": "Explain what overfitting is in one sentence.", "response": "Overfitting is when a model memorizes patterns specific to its training data — including noise — so it performs well on that data but generalizes poorly to new, unseen inputs."}
+{"instruction": "Convert this temperature to Celsius.", "input": "98.6 degrees Fahrenheit", "response": "98.6 degrees Fahrenheit is 37 degrees Celsius. The conversion is (F - 32) * 5/9 = (98.6 - 32) * 5/9 = 37."}
+{"instruction": "Write a polite one-line reply declining a meeting.", "response": "Thanks for the invite — I won't be able to make this one, but please share the notes and I'll follow up on anything that needs my input."}
+{"instruction": "List three primary colors.", "response": "The three primary colors are red, blue, and yellow."}
+{"instruction": "Summarize the purpose of a validation set.", "response": "A validation set is a held-out slice of data used during training to monitor generalization — it lets you detect overfitting and choose when to stop, without touching the final test set."}
+{"instruction": "Rewrite this sentence to be more concise.", "input": "Due to the fact that it was raining, we made the decision to stay indoors.", "response": "Because it was raining, we stayed indoors."}
+{"instruction": "What does the LoRA rank parameter control?", "response": "The LoRA rank (r) controls the capacity of the low-rank adapter matrices — higher rank means more trainable parameters and expressive power, but also more memory use and a higher risk of overfitting on small datasets."}
+{"instruction": "Give a friendly greeting for a customer support chatbot.", "response": "Hi there! Thanks for reaching out — how can I help you today?"}
+{"instruction": "Explain why we mask the loss on prompt tokens.", "response": "We mask the loss on prompt tokens so the model only learns to produce the response given the instruction, rather than learning to reproduce the instruction itself; this keeps the training signal focused on the behavior we actually want."}
+{"instruction": "Name the capital of Japan.", "response": "The capital of Japan is Tokyo."}
